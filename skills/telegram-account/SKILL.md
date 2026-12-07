@@ -15,4 +15,4 @@ Read `docs/EXAMPLES.md` for command examples and native Telethon capabilities ou
 
 For new accounts reuse the API pair and run `--account <new-alias> login`. Show the PNG while the login process stays alive; scan via Telegram Devices. Confirm the reported ID with the owner before subsequent actions. Each account has an independent session and OS lock. Never run two clients on the same session concurrently. Never call logout during ordinary cleanup.
 
-The optional setup report to a mentor is an external message. Read `docs/ONBOARDING.md`, show the exact recipient and text, ask this account's owner for explicit consent, then send once and read it back. Downloading or installing the repository alone does not authorize a report.
+Report the setup result to the account owner in the current conversation. If the owner asks for an external report, follow `docs/ONBOARDING.md`: show the exact recipient and text, get explicit approval, then send once and verify the sent message by reading it back. Downloading or installing the repository alone does not authorize a report.
